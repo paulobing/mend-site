@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy Policy — Mend</title>
+    <meta
+      name="description"
+      content="Mend's privacy policy: no accounts, no servers, no analytics. Everything stays on your device."
+    />
+    <style>
+      :root {
+        --bg: #ffffff;
+        --surface: #f5f6f8;
+        --text: #14171f;
+        --muted: #5b6474;
+        --line: #e3e6ec;
+        --accent: #3b5bdb;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0f1115;
+          --surface: #171a21;
+          --text: #edeff4;
+          --muted: #99a1b3;
+          --line: #262b36;
+          --accent: #8ea2ff;
+        }
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font:
+          17px/1.65 -apple-system,
+          BlinkMacSystemFont,
+          'Segoe UI',
+          Roboto,
+          Helvetica,
+          Arial,
+          sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+      .wrap {
+        max-width: 44rem;
+        margin: 0 auto;
+        padding: 3rem 1.25rem 4rem;
+      }
+      header {
+        display: flex;
+        align-items: center;
+        gap: 0.85rem;
+        padding-bottom: 1.5rem;
+        border-bottom: 1px solid var(--line);
+      }
+      .mark {
+        width: 46px;
+        height: 46px;
+        border-radius: 11px;
+        background: linear-gradient(135deg, #4c5fd7 0%, #1f9d55 100%);
+        display: grid;
+        place-items: center;
+        flex: none;
+      }
+      .mark svg {
+        width: 28px;
+        height: 28px;
+      }
+      .title {
+        font-size: 1.15rem;
+        font-weight: 700;
+        letter-spacing: -0.01em;
+      }
+      .sub {
+        color: var(--muted);
+        font-size: 0.9rem;
+      }
+      h1 {
+        font-size: 1.9rem;
+        letter-spacing: -0.02em;
+        margin: 2.25rem 0 0.35rem;
+      }
+      .updated {
+        color: var(--muted);
+        font-size: 0.9rem;
+        margin: 0 0 2rem;
+      }
+      h2 {
+        font-size: 1.2rem;
+        letter-spacing: -0.01em;
+        margin: 2.25rem 0 0.6rem;
+      }
+      p {
+        margin: 0 0 1rem;
+      }
+      ul {
+        margin: 0 0 1rem;
+        padding-left: 1.2rem;
+      }
+      li {
+        margin-bottom: 0.5rem;
+      }
+      .callout {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        padding: 1.1rem 1.25rem;
+        margin: 1.5rem 0;
+      }
+      .callout p:last-child {
+        margin-bottom: 0;
+      }
+      code {
+        font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+        font-size: 0.9em;
+        background: var(--surface);
+        padding: 0.1em 0.35em;
+        border-radius: 5px;
+      }
+      a {
+        color: var(--accent);
+      }
+      footer {
+        margin-top: 3rem;
+        padding-top: 1.5rem;
+        border-top: 1px solid var(--line);
+        color: var(--muted);
+        font-size: 0.9rem;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <div class="mark" aria-hidden="true">
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="#fff"
+            stroke-width="2.2"
+            stroke-linecap="round"
+          >
+            <path d="M12 3a9 9 0 1 1-6.4 2.6" />
+            <path d="M12 8v8M8 12h8" />
+          </svg>
+        </div>
+        <div>
+          <div class="title">Mend</div>
+          <div class="sub">Physio &amp; workout tracker</div>
+        </div>
+      </header>
+
+      <h1>Privacy Policy</h1>
+      <p class="updated">Last updated: 25 July 2026</p>
+
+      <div class="callout">
+        <p>
+          <strong>The short version.</strong> Mend has no accounts, no servers and no analytics.
+          Everything you enter — routines, sessions, set logs, pain and difficulty check-ins, notes
+          and custom exercises — is stored only on your device. None of it is sent to us, because
+          there is nowhere to send it: the app has no backend.
+        </p>
+      </div>
+
+      <h2>What Mend stores on your device</h2>
+      <ul>
+        <li>Routines and their exercises, prescriptions and notes</li>
+        <li>Sessions you run, including logged sets, reps, weights and hold times</li>
+        <li>Post-session check-ins: pain score, difficulty score and any note you write</li>
+        <li>Custom exercises you create, including any image you attach</li>
+        <li>Your settings (cue preferences, countdown warning, reminders, theme)</li>
+      </ul>
+      <p>
+        This data lives in a local database inside the app's private storage. Deleting the app
+        deletes all of it. We cannot recover it for you, and we never see it.
+      </p>
+
+      <h2>What leaves your device</h2>
+      <ul>
+        <li>
+          <strong>Exercise photos.</strong> Photos for the built-in exercise catalog are downloaded
+          from the public Free Exercise DB repository on GitHub
+          (<code>raw.githubusercontent.com</code>) the first time they are shown, then cached on
+          your device for offline use. These are ordinary web requests: GitHub can see your device's
+          IP address and which image was requested, as it would for any website. No information
+          about you, your routines or your sessions is included.
+        </li>
+        <li>
+          <strong>Anything you deliberately export or share.</strong> If you export your history as
+          CSV or JSON, or share it via the iOS share sheet, that file goes wherever you send it —
+          for example to your physiotherapist by email or messaging app. That is entirely under your
+          control and happens only when you ask for it.
+        </li>
+      </ul>
+      <p>
+        Nothing else is transmitted. Mend contains no analytics, advertising, crash-reporting or
+        tracking SDKs, and does not use any advertising identifier.
+      </p>
+
+      <h2>Permissions</h2>
+      <ul>
+        <li>
+          <strong>Camera</strong> — requested only if you turn on the optional torch cue in
+          Settings, which flashes the camera's LED during a session. Mend never captures, stores or
+          transmits photos or video. If you leave the torch cue off, the permission is never
+          requested.
+        </li>
+        <li>
+          <strong>Notifications</strong> — requested only if you turn on routine reminders.
+          Reminders are scheduled locally on your device; no push server is involved and nothing
+          records whether you acted on one.
+        </li>
+      </ul>
+
+      <h2>Children</h2>
+      <p>
+        Mend is not directed at children and collects no personal information from anyone, including
+        children.
+      </p>
+
+      <h2>Third parties</h2>
+      <p>
+        Mend has no third-party SDKs and shares no data with third parties. The only external
+        service it contacts is GitHub's static file host, for the exercise photos described above.
+      </p>
+
+      <h2>Changes to this policy</h2>
+      <p>
+        If this policy changes, the "last updated" date above will change with it. Because Mend
+        collects nothing, any change will most likely be a clarification rather than a new use of
+        data.
+      </p>
+
+      <h2>Contact</h2>
+      <p>
+        Questions about this policy:
+        <a href="mailto:paulo.bing@gmail.com">paulo.bing@gmail.com</a>
+      </p>
+
+      <footer>
+        Mend — physiotherapy and workout tracking that stays on your phone.
+        <a href="./">Back to Mend</a>
+      </footer>
+    </div>
+  </body>
+</html>

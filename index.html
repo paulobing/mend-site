@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mend — Physio &amp; Workout Tracker</title>
+    <meta
+      name="description"
+      content="Mend runs the exercise plan your physiotherapist gave you: spoken cues call every hold, side switch and rest, so your phone can stay on the mat."
+    />
+    <style>
+      :root {
+        --bg: #ffffff;
+        --surface: #f5f6f8;
+        --text: #14171f;
+        --muted: #5b6474;
+        --line: #e3e6ec;
+        --accent: #3b5bdb;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0f1115;
+          --surface: #171a21;
+          --text: #edeff4;
+          --muted: #99a1b3;
+          --line: #262b36;
+          --accent: #8ea2ff;
+        }
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font:
+          17px/1.65 -apple-system,
+          BlinkMacSystemFont,
+          'Segoe UI',
+          Roboto,
+          Helvetica,
+          Arial,
+          sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+      .wrap {
+        max-width: 52rem;
+        margin: 0 auto;
+        padding: 3rem 1.25rem 4rem;
+      }
+      header {
+        display: flex;
+        align-items: center;
+        gap: 0.85rem;
+        padding-bottom: 2.5rem;
+      }
+      .mark {
+        width: 56px;
+        height: 56px;
+        border-radius: 13px;
+        background: linear-gradient(135deg, #4c5fd7 0%, #1f9d55 100%);
+        display: grid;
+        place-items: center;
+        flex: none;
+      }
+      .mark svg {
+        width: 34px;
+        height: 34px;
+      }
+      .title {
+        font-size: 1.3rem;
+        font-weight: 700;
+        letter-spacing: -0.01em;
+      }
+      .sub {
+        color: var(--muted);
+        font-size: 0.92rem;
+      }
+      h1 {
+        font-size: clamp(2rem, 6vw, 2.9rem);
+        line-height: 1.15;
+        letter-spacing: -0.03em;
+        margin: 0 0 1rem;
+        max-width: 20ch;
+      }
+      .lede {
+        font-size: 1.15rem;
+        color: var(--muted);
+        max-width: 46ch;
+        margin: 0 0 2.5rem;
+      }
+      .shots {
+        display: flex;
+        gap: 1.25rem;
+        overflow-x: auto;
+        padding: 0.5rem 0 1.5rem;
+        scrollbar-width: thin;
+      }
+      .shots img {
+        width: 240px;
+        border-radius: 22px;
+        border: 1px solid var(--line);
+        flex: none;
+      }
+      h2 {
+        font-size: 1.25rem;
+        letter-spacing: -0.01em;
+        margin: 2.75rem 0 1rem;
+      }
+      .features {
+        display: grid;
+        gap: 1rem;
+        grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+        padding: 0;
+        margin: 0;
+        list-style: none;
+      }
+      .features li {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        padding: 1rem 1.15rem;
+      }
+      .features strong {
+        display: block;
+        margin-bottom: 0.25rem;
+      }
+      .features span {
+        color: var(--muted);
+        font-size: 0.95rem;
+      }
+      p {
+        margin: 0 0 1rem;
+      }
+      a {
+        color: var(--accent);
+      }
+      footer {
+        margin-top: 3.5rem;
+        padding-top: 1.5rem;
+        border-top: 1px solid var(--line);
+        color: var(--muted);
+        font-size: 0.9rem;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <div class="mark" aria-hidden="true">
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="#fff"
+            stroke-width="2.2"
+            stroke-linecap="round"
+          >
+            <path d="M12 3a9 9 0 1 1-6.4 2.6" />
+            <path d="M12 8v8M8 12h8" />
+          </svg>
+        </div>
+        <div>
+          <div class="title">Mend</div>
+          <div class="sub">Physio &amp; workout tracker for iPhone</div>
+        </div>
+      </header>
+
+      <h1>Do the exercises. Let the phone count.</h1>
+      <p class="lede">
+        Mend runs the plan your physiotherapist gave you — spoken cues call every hold, side switch
+        and rest, so you can keep your eyes on your form instead of the clock.
+      </p>
+
+      <div class="shots">
+        <img src="shot-session.png" alt="Mend counting down a timed hold during a session" />
+        <img
+          src="shot-progress.png"
+          alt="Adherence calendar and pain trend on the progress screen"
+        />
+      </div>
+
+      <h2>What it does</h2>
+      <ul class="features">
+        <li>
+          <strong>Guided sessions</strong>
+          <span
+            >A countdown you can read from the floor, spoken cues for the next exercise and side,
+            tones, haptics and a 3-2-1 warning before every hold ends.</span
+          >
+        </li>
+        <li>
+          <strong>Built for rehab</strong>
+          <span
+            >Timed holds, per-side exercises and changeover pauses are first-class — not bolted onto
+            a gym app.</span
+          >
+        </li>
+        <li>
+          <strong>Evidence for your physio</strong>
+          <span
+            >Pain and difficulty check-ins, adherence and progress charts, and CSV/JSON export you
+            can send before your next appointment.</span
+          >
+        </li>
+        <li>
+          <strong>Quiet by design</strong>
+          <span
+            >No account, no cloud, no ads, no tracking, no streaks. Your data stays on your
+            phone.</span
+          >
+        </li>
+      </ul>
+
+      <h2>Support</h2>
+      <p>
+        Questions, bug reports or a feature you're missing — email
+        <a href="mailto:paulo.bing@gmail.com">paulo.bing@gmail.com</a> and you'll get a reply from
+        the person who builds the app.
+      </p>
+      <p>
+        Because Mend stores everything locally, deleting the app deletes your history. There is no
+        account to recover it from, so export anything you want to keep first (History → Export).
+      </p>
+
+      <footer>
+        <a href="privacy.html">Privacy policy</a> · Mend is made by Paulo Bing. It does not give
+        medical advice; it follows the plan you or your physiotherapist put in.
+      </footer>
+    </div>
+  </body>
+</html>
