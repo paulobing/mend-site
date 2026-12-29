@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Drawing credits — 61 Seconds</title>
+    <meta
+      name="description"
+      content="Authors and licence of the exercise drawings in 61 Seconds."
+    />
+    <style>
+      :root {
+        --bg: #ffffff;
+        --surface: #f5f6f8;
+        --text: #14171f;
+        --muted: #5b6474;
+        --line: #e3e6ec;
+        --accent: #3b5bdb;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0f1115;
+          --surface: #171a21;
+          --text: #edeff4;
+          --muted: #99a1b3;
+          --line: #262b36;
+          --accent: #8ea2ff;
+        }
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font:
+          17px/1.65 -apple-system,
+          BlinkMacSystemFont,
+          'Segoe UI',
+          Roboto,
+          Helvetica,
+          Arial,
+          sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+      .wrap {
+        max-width: 44rem;
+        margin: 0 auto;
+        padding: 3rem 1.25rem 4rem;
+      }
+      header {
+        display: flex;
+        align-items: center;
+        gap: 0.85rem;
+        padding-bottom: 1.5rem;
+        border-bottom: 1px solid var(--line);
+      }
+      .mark {
+        width: 56px;
+        height: 56px;
+        border-radius: 13px;
+        flex: none;
+      }
+      .title {
+        font-size: 1.15rem;
+        font-weight: 700;
+        letter-spacing: -0.01em;
+      }
+      .sub {
+        color: var(--muted);
+        font-size: 0.9rem;
+      }
+      h1 {
+        font-size: 1.9rem;
+        letter-spacing: -0.02em;
+        margin: 2.25rem 0 0.35rem;
+      }
+      .updated {
+        color: var(--muted);
+        font-size: 0.9rem;
+        margin: 0 0 2rem;
+      }
+      h2 {
+        font-size: 1.2rem;
+        letter-spacing: -0.01em;
+        margin: 2.25rem 0 0.6rem;
+      }
+      p {
+        margin: 0 0 1rem;
+      }
+      ul {
+        margin: 0 0 1rem;
+        padding-left: 1.2rem;
+      }
+      li {
+        margin-bottom: 0.5rem;
+      }
+      .callout {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        padding: 1.1rem 1.25rem;
+        margin: 1.5rem 0;
+      }
+      .callout p:last-child {
+        margin-bottom: 0;
+      }
+      code {
+        font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+        font-size: 0.9em;
+        background: var(--surface);
+        padding: 0.1em 0.35em;
+        border-radius: 5px;
+      }
+      a {
+        color: var(--accent);
+      }
+      footer {
+        margin-top: 3rem;
+        padding-top: 1.5rem;
+        border-top: 1px solid var(--line);
+        color: var(--muted);
+        font-size: 0.9rem;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <img class="mark" src="icon.png" alt="" />
+        <div>
+          <div class="title">61 Seconds</div>
+          <div class="sub">Workout timer for planks, holds and sets</div>
+        </div>
+      </header>
+
+      <h1>Drawing credits</h1>
+      <p>
+        The line drawings of the exercise catalog in 61 Seconds come from two open collections. Both
+        are licensed under
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/"
+          >Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0)</a
+        >.
+      </p>
+      <ul>
+        <li>
+          <a href="https://github.com/everkinetic/data">Everkinetic</a>, created by Greg Priday
+        </li>
+        <li>
+          <a href="https://github.com/bryllim/workout-guide">Workout Guide</a> by
+          <a href="https://bryllim.com">Bryl Lim</a>, which builds on artwork from Everkinetic
+        </li>
+      </ul>
+      <h2>What we changed</h2>
+      <p>
+        Each drawing was scaled and centred on a white square, and saved as a small grayscale PNG.
+        The white lines of Workout Guide were turned black. The figures themselves are unchanged.
+        Neither author endorses 61 Seconds.
+      </p>
+      <h2>Our versions</h2>
+      <p>
+        You can <a href="exercise-drawings.zip">download the drawings as used in the app</a>. They
+        are shared under the same licence, CC BY-SA 4.0. The coloured pictures in the app are our
+        own and are not part of this collection.
+      </p>
+    </div>
+  </body>
+</html>
